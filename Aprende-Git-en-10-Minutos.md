@@ -8,7 +8,7 @@
 
 ---
 
-## 💻 Instalación y configuración inicial
+## 💻Configuración inicial
 
 Configurar nombre y correo electrónico globalmente:
 
