@@ -2,7 +2,7 @@
 
 Aquí encontrarás una colección de **tutoriales y resúmenes** diseñados para mejorar tus habilidades en:  
 
-🔹 **Git** – Control de versiones como un pro.  
+🔹 **Git y GitHub** – Control de versiones como un pro.  
 🐳 **Docker** – Contenedores para un desarrollo ágil y eficiente.  
 🖥️ **Visual Studio Code** – Configuración y trucos para optimizar tu flujo de trabajo.  
 🐘 **PHP** – Domina el backend con código limpio y eficiente.  
